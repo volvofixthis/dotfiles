@@ -13,10 +13,8 @@ output $o2 resolution 1920x1080 position 2560 0
 #seat * hide_cursor 6000
 
 input "type:keyboard" {
-    xkb_model "applealu_iso"
     xkb_layout "us,ru"
     xkb_variant ",winkeys"
-    xkb_options "grp:win_space_toggle"
     repeat_delay 250
     repeat_rate 100
 	xkb_numlock enable 

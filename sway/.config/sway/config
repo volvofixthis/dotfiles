@@ -21,4 +21,4 @@ set $o2 HDMI-A-1
 
 include /etc/sway/config.d/*
 include $HOME/.config/sway/config.d/*
-
+include $HOME/.config/sway-local.conf
