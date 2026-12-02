@@ -13,7 +13,7 @@ set $term kitty
 
 set $files thunar
 
-set $menu rofi -show run -icon-theme Papirus -show-icons
+set $menu rofi -show drun -modi run,drun -icon-theme Papirus -show-icons
 
 
 set $o1 eDP-1
